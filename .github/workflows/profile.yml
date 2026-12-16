@@ -1,0 +1,30 @@
+# Refresh the profile only from the approved selection.
+name: Profile cards
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '25 12 * * 1'
+permissions:
+  contents: write
+concurrency: profile-cards
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read selected projects and render
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_READ_TOKEN }}
+          PUBLIC_TOKEN: ${{ github.token }}
+          PRIVATE_REPOS: ${{ secrets.PRIVATE_REPOS }}
+          PRIVATE_SNAPSHOT: ${{ secrets.PRIVATE_SNAPSHOT }}
+        run: python3 profile.py
+      - name: Save changed artwork
+        run: |
+          git add -- assets/*.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh profile artwork'
+          git push

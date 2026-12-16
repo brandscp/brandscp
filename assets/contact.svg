@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 340" width="1000" height="340" font-family="DejaVu Sans Mono,monospace"><style>
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes travel{to{stroke-dashoffset:-120}}
+@keyframes glow{50%{opacity:.44}}
+@keyframes expand{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.83)}}
+@keyframes blink{50%{opacity:.08}}
+@media (prefers-reduced-motion:no-preference){
+.ring,.reverse{transform-box:fill-box;transform-origin:center;animation:orbit 38s linear infinite}
+.reverse{animation-direction:reverse;animation-duration:56s}
+.flow{animation:travel 12s linear infinite}
+.beat{animation:glow 4s ease-in-out infinite}
+.cursor{animation:blink 1.8s ease-in-out infinite}
+.wave{transform-box:fill-box;transform-origin:left;animation:expand 5s ease-in-out infinite}
+}
+</style><defs><radialGradient id="sky" cx="82%" cy="20%" r="80%"><stop stop-color="#101a32"/><stop offset="1" stop-color="#080c18"/></radialGradient></defs><rect x="1" y="1" width="998" height="338" rx="24" fill="url(#sky)" stroke="#344971"/><text x="42" y="44" font-size="14" fill="#9aaecf" text-anchor="start" letter-spacing="3">07   /   OPEN CHANNEL</text><text x="42" y="90" font-size="30" fill="#edf3ff" text-anchor="start" >Get in touch</text><path stroke="#283957" d="M42 117 L958 117" stroke-dasharray="8 14"/><text x="46" y="184" font-size="26" fill="#79a2ff" text-anchor="start" >↗</text><text x="100" y="184" font-size="16" fill="#9aaecf" text-anchor="start" >GITHUB</text><text x="260" y="184" font-size="22" fill="#edf3ff" text-anchor="start" >@brandscp</text><text x="46" y="248" font-size="26" fill="#79a2ff" text-anchor="start" >↗</text><text x="100" y="248" font-size="16" fill="#9aaecf" text-anchor="start" >WEBSITE</text><text x="260" y="248" font-size="22" fill="#edf3ff" text-anchor="start" >brandoncano.blog</text><circle cx="815" cy="200" r="100" fill="none" class="ring" stroke="#79a2ff" stroke-dasharray="105 28 12 15"/><circle cx="815" cy="200" r="81" fill="none" class="reverse" stroke="#9aaecf" stroke-dasharray="105 28 12 15"/><circle cx="815" cy="200" r="59" fill="none" class="ring" stroke="#ffe562" stroke-dasharray="105 28 12 15"/><text x="815" y="211" font-size="32" fill="#edf3ff" text-anchor="middle" >BC</text></svg>

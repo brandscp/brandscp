@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 380" width="1000" height="380" font-family="DejaVu Sans Mono,monospace"><style>
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes travel{to{stroke-dashoffset:-120}}
+@keyframes glow{50%{opacity:.44}}
+@keyframes expand{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.83)}}
+@keyframes blink{50%{opacity:.08}}
+@media (prefers-reduced-motion:no-preference){
+.ring,.reverse{transform-box:fill-box;transform-origin:center;animation:orbit 38s linear infinite}
+.reverse{animation-direction:reverse;animation-duration:56s}
+.flow{animation:travel 12s linear infinite}
+.beat{animation:glow 4s ease-in-out infinite}
+.cursor{animation:blink 1.8s ease-in-out infinite}
+.wave{transform-box:fill-box;transform-origin:left;animation:expand 5s ease-in-out infinite}
+}
+</style><defs><radialGradient id="sky" cx="82%" cy="20%" r="80%"><stop stop-color="#101a32"/><stop offset="1" stop-color="#080c18"/></radialGradient></defs><rect x="1" y="1" width="998" height="378" rx="24" fill="url(#sky)" stroke="#344971"/><text x="42" y="44" font-size="14" fill="#9aaecf" text-anchor="start" letter-spacing="3">04   /   TIMELINE</text><text x="42" y="90" font-size="30" fill="#edf3ff" text-anchor="start" >Repository creation dates</text><path stroke="#283957" d="M42 117 L958 117" stroke-dasharray="8 14"/><path stroke="#79a2ff" d="M65 246 L935 246" class="flow" stroke-dasharray="8 7"/><circle cx="133" cy="246" r="16" fill="#192c50" stroke="#79a2ff"/><circle cx="133" cy="246" r="5" fill="#ffe562" /><text x="133" y="180" font-size="18" fill="#edf3ff" text-anchor="middle" >Real estate</text><text x="133" y="206" font-size="15" fill="#9aaecf" text-anchor="middle" >MAY 2026</text><circle cx="316" cy="246" r="16" fill="#192c50" stroke="#79a2ff"/><circle cx="316" cy="246" r="5" fill="#ffe562" /><text x="316" y="310" font-size="18" fill="#edf3ff" text-anchor="middle" >Portuguese practice</text><text x="316" y="336" font-size="15" fill="#9aaecf" text-anchor="middle" >AUG 2026</text><circle cx="499" cy="246" r="16" fill="#192c50" stroke="#79a2ff"/><circle cx="499" cy="246" r="5" fill="#ffe562" /><text x="499" y="180" font-size="18" fill="#edf3ff" text-anchor="middle" >Note taking</text><text x="499" y="206" font-size="15" fill="#9aaecf" text-anchor="middle" >SEP 2026</text><circle cx="682" cy="246" r="16" fill="#192c50" stroke="#79a2ff"/><circle cx="682" cy="246" r="5" fill="#ffe562" /><text x="682" y="310" font-size="18" fill="#edf3ff" text-anchor="middle" >ParkingProgram</text><text x="682" y="336" font-size="15" fill="#9aaecf" text-anchor="middle" >NOV 2026</text><circle cx="865" cy="246" r="16" fill="#192c50" stroke="#79a2ff"/><circle cx="865" cy="246" r="5" fill="#ffe562" /><text x="865" y="180" font-size="18" fill="#edf3ff" text-anchor="middle" >Textbook adoptions</text><text x="865" y="206" font-size="15" fill="#9aaecf" text-anchor="middle" >NOV 2026</text></svg>

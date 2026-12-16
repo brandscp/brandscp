@@ -1,111 +1,61 @@
-## Learning log
+<!-- GitHub profile for @brandscp. Selected repositories only. -->
+![Brandon Alexander Cano Perez — Full-stack developer. Selected work across six public and six private repositories.](assets/profile.svg)
 
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=brandscp"><img src="https://www.gitskins.com/api/section/hero?username=brandscp&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F196824203%3Fu%3Dc2eeb82f61a8a9d1615089a8b0a26a667956f39f%26v%3D4" alt="brandscp hero visual" /></a>
+  <strong>I build web applications and WordPress themes.</strong><br>
+  My projects range from tracking parking fees in Diriamba, Nicaragua, to reviewing what I learned in a Portuguese conversation.
 </p>
-
-**Brandon Alexander Cano Perez** · Frontend or full-stack engineer
-
-## Currently learning
-
-> Building useful things and learning in public.
-
-**Learning next**
-
-- JavaScript
-- EJS
-- CSS
-
-🌐 [Website](brandoncano.blog) · 👥 **3** followers · **9** following
-
-## Tools I’m practicing
-
-- **JavaScript** · 55%
-- **EJS** · 19%
-- **CSS** · 11%
-- **PLpgSQL** · 8%
-- **TypeScript** · 2%
-- **Python** · 2%
-- **HTML** · 1%
-
-## Projects in progress
-
-<details>
-<summary><b>pacific-ux-signature-assignment</b> · open source</summary>
-
-A selected project from this GitHub profile.<br/>
-⭐ 0 · 🍴 0
-
-[View repository](https://github.com/brandscp/pacific-ux-signature-assignment)
-</details>
-
-<details>
-<summary><b>textbook-adoptions</b> · JavaScript</summary>
-
-Chapter 14 Project 2 textbook adoption register built with React, Node.js, and MongoDB<br/>
-⭐ 0 · 🍴 0
-
-[View repository](https://github.com/brandscp/textbook-adoptions)
-</details>
-
-<details>
-<summary><b>ParkingProgram</b> · JavaScript</summary>
-
-A selected project from this GitHub profile.<br/>
-⭐ 0 · 🍴 0
-
-[View repository](https://github.com/brandscp/ParkingProgram)
-</details>
-
-<details>
-<summary><b>Note_taking_app</b> · TypeScript</summary>
-
-A selected project from this GitHub profile.<br/>
-⭐ 0 · 🍴 0
-
-[View repository](https://github.com/brandscp/Note_taking_app)
-</details>
-
-<details>
-<summary><b>node-lab-1</b> · JavaScript</summary>
-
-A selected project from this GitHub profile.<br/>
-⭐ 0 · 🍴 0
-
-[View repository](https://github.com/brandscp/node-lab-1)
-</details>
-
-<details>
-<summary><b>Secure-RAG</b> · Python</summary>
-
-Secure Retrieval Augmented Generation bussines<br/>
-⭐ 0 · 🍴 0
-
-[View repository](https://github.com/brandscp/Secure-RAG)
-</details>
-
-## Progress so far
-
-- **Current streak:** 0 days
-- **Longest streak:** 5 days
-- **Active days:** 23 days
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=brandscp&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F196824203%3Fu%3Dc2eeb82f61a8a9d1615089a8b0a26a667956f39f%26v%3D4" alt="brandscp stats visual" />
+  <a href="https://brandoncano.blog">Website</a> · <a href="https://github.com/brandscp?tab=repositories">Public repositories</a>
 </p>
 
-## Learning streak
+<p align="center">✦ ───────────── ✦</p>
+
+## What I work on
+
+![Web applications for parking operations, custom WordPress themes and study tools.](assets/focus.svg)
+
+I like working on the details that make an app useful after the first click. Can an operator trace a charge back to a parking stay? Can an editor update a property listing without touching a template?
+
+## Languages and tools
+
+![Language breakdown by repository size in bytes](assets/languages.svg)
+
+I use **PHP and WordPress** for content-driven sites, **Node.js and PostgreSQL** for transactional workflows, and **React** for interactive interfaces.
+
+<sub>Language shares are based on bytes reported by GitHub across 12 selected repositories I own. The totals include teammates’ code in shared projects.</sub>
+
+## Selected projects
+
+![Project map connecting ParkingProgram, a real estate theme, a Portuguese study app, a textbook register and a note-taking app.](assets/projects.svg)
+
+- [ParkingProgram](https://github.com/brandscp/ParkingProgram) — Tracks vehicle entry and exit, calculates fees and records receipts and shift revenue.
+
+- [Textbook adoptions](https://github.com/brandscp/textbook-adoptions) — Registers textbook selections using React, Node.js and MongoDB.
+
+- [Note taking](https://github.com/brandscp/Note_taking_app) — A TypeScript app for keeping notes.
+
+- **Real estate theme** · Private — Lets editors manage property content in WordPress and displays it through custom PHP templates.
+
+- **Portuguese practice** · Private — Helps me save and review what I learned after a Brazilian Portuguese conversation.
+
+
+![Repository creation dates in 2026. Real estate in May, Portuguese practice in August, notes in September, parking and textbooks in November.](assets/timeline.svg)
+
+## Coding activity
+
+![Year-to-date commits, active days and highest daily commit count](assets/metrics.svg)
+
+![Daily activity on default branches. Yellow marks days with at least five commits.](assets/activity.svg)
+
+<sub>My commits on the default branches of the same 12 repositories, grouped by author date in Managua time. The calendar shows the last refresh date.</sub>
+
+## Get in touch
+
+[![Contact Brandon Cano at brandoncano.blog or find @brandscp on GitHub](assets/contact.svg)](https://brandoncano.blog)
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=brandscp&theme=neon" alt="brandscp contribution activity" />
+  Working on a WordPress theme or an app for a local business? I'd love to hear about it.<br><br>
+  <a href="https://brandoncano.blog">Website ↗</a> · <a href="https://github.com/brandscp">GitHub ↗</a>
 </p>
-
-## Say hello
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=brandscp&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F196824203%3Fu%3Dc2eeb82f61a8a9d1615089a8b0a26a667956f39f%26v%3D4" alt="brandscp social visual" />
-</p>
-
-<a href="https://github.com/brandscp">GitHub</a> · <a href="https://brandoncano.blog">Website</a>
-
-<p align="center"><sub>Brandon Alexander Cano Perez · Learning profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=brandscp">GitSkins</a></sub></p>
